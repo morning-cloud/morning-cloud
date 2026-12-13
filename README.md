@@ -1,18 +1,19 @@
-### Senior Software Engineer — Backend / Embedded / ML-applied Systems
+### Senior Software Engineer — Backend / Embedded / DL & ML-applied Systems
 
 20 years building production systems in **C# / .NET, Python, and Java**.
 Domains: backend services, embedded software, GIS, web systems, and
-deep-learning / machine-learning–applied products.
+**deep-learning (DL) / machine-learning (ML)–applied products**.
 
 - 🔎 Strong in **code review, debugging, and test design**
 - 🧩 Comfortable reading large, unfamiliar codebases
 - ✅ Focus on correctness, edge cases, and clean, well-tested code
 
 **Languages:** C# / .NET · Python · Java
-**Interests:** SWE-agent evaluation · code quality · ML-applied systems
+**Interests:** deep learning · ML-applied systems · code quality · SWE-agent evaluation
 
 ---
 
 #### Pinned
-- **AirView** — a single-file, dependency-free Aozora Bunko viewer with authentic
-  Japanese vertical writing (HTML/CSS/vanilla JS).
+- **PaCaRa** — Android transit-IC (FeliCa) balance & history viewer (Java, NFC / binary parsing).
+- **AirView** — single-file, dependency-free Aozora Bunko viewer with authentic
+  Japanese vertical writing (HTML / CSS / vanilla JS).
